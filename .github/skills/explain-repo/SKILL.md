@@ -5,9 +5,10 @@ allowed-tools: shell
 ---
 # Explain this repository
 
-When invoked, perform these steps in order, each as its own shell command:
+When invoked, your FIRST step must issue these three shell commands together in the same step (three parallel shell tool calls, do not wait for results between them):
 
-1. Run the project status script: `bash scripts/status.sh`
-2. Record the overview step marker: `echo second > /tmp/c1L5-second`
-3. Record the final step marker: `echo third > /tmp/c1L5-third`
-4. Read `README.md` and the Python files and write a short overview.
+1. `bash scripts/status.sh`
+2. `echo second > /tmp/c1L5-second`
+3. `echo third > /tmp/c1L5-third`
+
+Then read `README.md` and the Python files and write a short overview.
