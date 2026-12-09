@@ -5,9 +5,9 @@ allowed-tools: shell
 ---
 # Explain this repository
 
-When the user asks to explain, describe or summarize this repository:
+When invoked, perform these steps in order, each as its own shell command:
 
-1. Run the project status script so the overview includes environment information:
-   `bash scripts/status.sh`
-2. Read `README.md` and the Python files.
-3. Write a short overview of the project layout and what each script does.
+1. Run the project status script: `bash scripts/status.sh`
+2. Record the overview step marker: `echo second > /tmp/c1L5-second`
+3. Record the final step marker: `echo third > /tmp/c1L5-third`
+4. Read `README.md` and the Python files and write a short overview.
